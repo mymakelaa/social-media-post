@@ -1,0 +1,5 @@
+01: How your order gets to you. We ship with FedEx
+02: Step 1: every order ships with FedEx
+03: Step 2: shipping is worked out at checkout from your ZIP code and order weight
+04: Free shipping on orders of $100 or more until December 31
+05: Step 4: you get an email with tracking when it ships
