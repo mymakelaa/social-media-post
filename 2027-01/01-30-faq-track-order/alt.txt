@@ -1,0 +1,4 @@
+01: Makelaa explained: where's my order?
+02: Three emails: confirmed right after you order, shipped with your FedEx tracking number, and delivered when it reaches you
+03: Signed in? Your Orders page shows every order as it moves from placed to shipped to delivered
+04: Checked out as a guest? Look up your order on the Orders page with your order number and the email you used. Still stuck? Email support@makelaa.com

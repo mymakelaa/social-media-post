@@ -1,0 +1,4 @@
+01: Quiz: guess the dish from three clues. It is from Cameroon, made with bitterleaf and peanuts, and eaten with plantain
+02: Options: A ndolé, B egusi soup, C efo riro. Comment before you swipe
+03: Answer: A, ndolé, Cameroon's national dish: bitterleaf stewed with ground peanuts and crayfish, with beef, fish or shrimp, eaten with plantains, bobolo or miondo
+04: A bowl of egusi soup. Egusi soup is made with ground melon seeds, and efo riro is a Yoruba leafy stew. Which one have you never tried?
