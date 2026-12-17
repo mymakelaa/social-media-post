@@ -1,0 +1,4 @@
+01: Quiz: which snack is made from cassava?
+02: Options: A akara, B puff puff, C agbeli kaklo. Comment before you swipe
+03: Answer: C. Agbeli kaklo is grated cassava and onion, rolled into balls and fried. It comes from the Volta Region and is eaten with coconut
+04: Puff puff on a plate. Akara is black-eyed beans, puff puff is flour, yeast and sugar, agbeli kaklo is cassava

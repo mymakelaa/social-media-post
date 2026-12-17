@@ -1,0 +1,4 @@
+01: Makelaa explained: ways to pay
+02: At checkout: credit and debit cards, Apple Pay, Google Pay, Cash App Pay and Klarna
+03: Payments go through Stripe. Your card details are handled by Stripe, not stored by Makelaa
+04: Questions about a payment? Email support@makelaa.com. How do you like to pay?
